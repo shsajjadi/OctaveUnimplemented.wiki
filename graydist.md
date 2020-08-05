@@ -48,8 +48,8 @@ sq2 1  sq2
 1   p  1
 sq2 1  sqt
 </pre>
-where sqt is equal to `sqrt(2)` .
 
+...where sqt is equal to `sqrt(2)` .
 
 The type of T is double if the type of I is double. For other input types the type of output is single.
 
