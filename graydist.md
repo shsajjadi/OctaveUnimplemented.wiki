@@ -32,9 +32,9 @@ distance between points p and its neighbor q.
 SpatialDistance differs based on the chosen distance metric _method_ that is one of "chessboard"(default)| "cityblock" | "quasi-euclidean". In a 2D image the spatial distance between the center pixel p and its 8 neighbors is computed as:
 
 - "chessboard"
-`
-1 1 1
-1 p 1
-1 1 1
-`
+`1 1 1`
+`1 p 1`
+`1 1 1`
+
+- "cityblock"
 In a 2D image the spatial distance between the center pixel p and its 8 neighbors is computed as:
