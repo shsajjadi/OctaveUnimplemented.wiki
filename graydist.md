@@ -1,4 +1,4 @@
-# Compute gray weighted distance transform GWD of image.
+# Gray Weighted Distance transform GWD of image.
 
 ### Usage
 
@@ -25,4 +25,16 @@ the gray weighted distance corresponds to the surface area estimation under the 
 
 The cost of each step in GWD is computed as:
 
-@`0.5 * (I(p) + I(q)) * SpatialDistance(pq)`
+`0.5 * (I(p) + I(q)) * SpatialDistance(pq)`
+
+where  I(x) is the gray value of the point x and SpatialDistance(pq) shows the spatial
+distance between points p and its neighbor q.
+SpatialDistance differs based on the chosen distance metric _method_ that is one of "chessboard"(default)| "cityblock" | "quasi-euclidean". In a 2D image the spatial distance between the center pixel p and its 8 neighbors is computed as:
+
+- "chessboard"
+`
+1 1 1
+1 p 1
+1 1 1
+`
+In a 2D image the spatial distance between the center pixel p and its 8 neighbors is computed as:
