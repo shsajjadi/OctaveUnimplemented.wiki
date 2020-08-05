@@ -33,7 +33,7 @@ SpatialDistance differs based on the chosen distance metric _method_ that is one
 
 - "chessboard"\
 
-| | | |
+|<!-- --> |<!-- --> |<!-- --> |
 |-|-|-|
 |1|1|1|
 |1|p|1|
