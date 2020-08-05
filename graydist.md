@@ -1,5 +1,10 @@
 # Gray Weighted Distance transform GWD of image.
 
+### Installation
+Use the following command to build graydist.oct :\
+> mkoctfile graydist.cc
+
+
 ### Usage
 
     T = graydist(I, mask)
