@@ -1,1 +1,2 @@
-content page1
+- image
+-- graydist
