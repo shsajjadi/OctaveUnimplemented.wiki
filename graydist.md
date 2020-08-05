@@ -2,7 +2,7 @@
 
 ### Installation
 Use the following command to build graydist.oct :
-> >mkoctfile graydist.cc
+> mkoctfile graydist.cc
 
 
 ### Usage
