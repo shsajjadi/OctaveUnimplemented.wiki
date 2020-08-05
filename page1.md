@@ -1,2 +1,2 @@
 - image
-  - [gray weighted distance transform](https://github.com/shsajjadi/OctaveUnimplemented/wiki/page1)
+  - [graydist](https://github.com/shsajjadi/OctaveUnimplemented/wiki/page1)-gray weighted distance transform
