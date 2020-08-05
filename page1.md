@@ -1,2 +1,2 @@
 - image
-  - graydist
+  - [gray weighted distance transform](https://github.com/shsajjadi/OctaveUnimplemented/wiki/page1)
