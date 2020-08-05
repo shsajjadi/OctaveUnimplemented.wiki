@@ -12,7 +12,7 @@ The image I can be a multidimensional array of non negative values.
 The seed points can be provided in three ways:
 
 - mask: 
-A logical matrix with the same size as @var{I} that true values correspond to seed points
+A logical matrix with the same size as I that true values correspond to seed points
 - C, R: 
 Indexes of columns and rows of the seed points
 - ind: 
