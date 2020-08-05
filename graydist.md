@@ -37,5 +37,8 @@ SpatialDistance differs based on the chosen distance metric _method_ that is one
 1 1 1
 </pre>
 
-- "cityblock"
-In a 2D image the spatial distance between the center pixel p and its 8 neighbors is computed as:
+- "cityblock" <pre>
+inf 1  inf
+1   p  1
+inf 1  inf
+</pre>
