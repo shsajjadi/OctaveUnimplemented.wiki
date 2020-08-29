@@ -1,8 +1,8 @@
 # Weighted distance transform on curved space.
 
 ### Installation
-Use the following command to build graydist.oct :
-> mkoctfile graydist.cc
+Use the following command to build curvdist.oct :
+> mkoctfile curvdist.cc
 
 
 ### Usage
