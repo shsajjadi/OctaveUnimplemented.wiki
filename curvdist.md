@@ -62,7 +62,7 @@ inf 1  inf
 - "quasi-euclidean" <pre>
 sq2 1  sq2
 1   p  1
-sq2 1  sqt
+sq2 1  sq2
 </pre>
 
    where sq2 is equal to `sqrt(2)` .
